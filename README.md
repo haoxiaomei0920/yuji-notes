@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/icon.png" width="92" alt="屿记图标"></p>
 <h1 align="center">屿记 · Yuji Notes</h1>
 <p align="center">用一个文件夹管理笔记，也能随手打开一个 Markdown 文件。</p>
-<p align="center"><b>简体中文</b> · <a href="README.en.md">English</a> · <a href="https://github.com/haoxiaomei0920/yuji-notes/releases/tag/v0.8.0-beta">下载应用</a> · <a href="docs/releases/v0.8.0-beta.md">v0.8.0 Beta</a> · <a href="docs/guide.zh-CN.md">使用指南</a> · <a href="CONTRIBUTING.md">参与开发</a></p>
+<p align="center"><a href="https://haoxiaomei0920.github.io/yuji-notes/">官网</a> · <b>简体中文</b> · <a href="README.en.md">English</a> · <a href="https://github.com/haoxiaomei0920/yuji-notes/releases/tag/v0.8.0-beta">下载应用</a> · <a href="docs/releases/v0.8.0-beta.md">v0.8.0 Beta</a> · <a href="docs/guide.zh-CN.md">使用指南</a> · <a href="CONTRIBUTING.md">参与开发</a></p>
 
 ![屿记的笔记库和编辑器，打开示例笔记《京都漫游计划》](docs/images/library.png)
 

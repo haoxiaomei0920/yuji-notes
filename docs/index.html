@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fcf9f1">
+  <title>屿记 Yuji Notes · 免费开源的本地 Markdown 笔记软件</title>
+  <meta name="description" content="屿记是一款面向 Mac 和 Windows 的本地 Markdown 笔记软件。用斜杠菜单排版，拖动节点画思维导图，整理文件夹里的笔记。免费开源，无需注册。">
+  <link rel="canonical" href="https://haoxiaomei0920.github.io/yuji-notes/">
+  <meta property="og:title" content="屿记 Yuji Notes · 让写作回归简单">
+  <meta property="og:description" content="用一个文件夹管理笔记，也能随手打开一个 Markdown 文件。支持 macOS 和 Windows。">
+  <meta property="og:url" content="https://haoxiaomei0920.github.io/yuji-notes/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://haoxiaomei0920.github.io/yuji-notes/images/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="屿记 Yuji Notes，展示打开京都漫游计划的本地笔记库">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="images/icon.png">
+  <link rel="preload" as="image" href="images/lake.webp">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳至正文</a>
+  <header>
+    <div class="head-inner">
+      <a class="brand" href="#top" aria-label="屿记首页"><img src="images/icon.png" alt="" width="50" height="50"><b>屿记</b><span>Yuji Notes</span></a>
+      <nav id="nav" aria-label="主导航">
+        <a href="#features">功能预览</a><a href="#guide">快速上手</a><a href="#faq">常见问题</a>
+        <a href="https://github.com/haoxiaomei0920/yuji-notes" class="repo"><svg aria-hidden="true" viewBox="0 0 24 24" class="os-icon" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55l-.02-2.14c-3.19.69-3.86-1.35-3.86-1.35-.53-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.34.95.11-.74.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.96 10.96 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.68 5.38-5.24 5.66.41.36.78 1.06.78 2.14l-.01 3.16c0 .3.21.67.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+      </nav>
+      <div class="actions">
+        <a class="button solid small" href="#download" data-open>免费下载<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg></a>
+        <button class="toggle" aria-expanded="false" aria-controls="nav" aria-label="切换导航菜单"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="slogan">
+      <div class="land"></div>
+      <a class="release" href="https://github.com/haoxiaomei0920/yuji-notes/releases/tag/v0.8.0-beta"><span></span> v0.8.0 Beta <i></i> 查看更新 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a>
+      <h1 id="slogan">让写作<span>回归简单<svg viewBox="0 0 295 16" preserveAspectRatio="none" aria-hidden="true"><path d="M1 12Q97 -5 255 5Q286 7 294 13C236 8 142 8 65 12L26 14L42 12Z" fill="#eab671"/></svg></span></h1>
+      <p class="lede">免费开源的 Markdown 笔记软件。<br>无需注册，离线可用，笔记保存在本地。</p>
+      <div id="download" class="downloads" aria-label="下载屿记">
+        <div class="platform" data-os="mac">
+          <a class="button" href="https://github.com/haoxiaomei0920/yuji-notes/releases/download/v0.8.0-beta/Yuji-0.8.0-macOS-arm64.zip" data-get="mac"><svg aria-hidden="true" viewBox="0 0 24 24" class="os-icon" fill="currentColor"><path d="M17.05 12.54c.03 3.32 2.91 4.43 2.94 4.45-.03.08-.46 1.58-1.52 3.13-.92 1.34-1.88 2.67-3.38 2.7-1.47.03-1.96-.87-3.65-.87-1.68 0-2.22.84-3.62.9-1.45.05-2.55-1.45-3.48-2.79-1.9-2.74-3.35-7.75-1.4-11.13.97-1.68 2.7-2.74 4.58-2.77 1.42-.03 2.77.96 3.64.96.87 0 2.5-1.19 4.22-1.01.72.03 2.74.29 4.03 2.18-.1.07-2.4 1.41-2.36 4.25zm-2.78-8.17C15.04 3.44 15.57 2.14 15.42.86c-1.11.04-2.45.74-3.25 1.67-.71.82-1.34 2.14-1.17 3.39 1.24.1 2.52-.63 3.27-1.55z"/></svg>下载 macOS 版</a>
+          <span>macOS 13+ · Apple 芯片</span>
+        </div>
+        <div class="platform" data-os="win">
+          <a class="button" href="https://github.com/haoxiaomei0920/yuji-notes/releases/download/v0.8.0-beta/Yuji-0.8.0-Windows-x64.zip" data-get="win"><svg aria-hidden="true" viewBox="0 0 24 24" class="os-icon" fill="currentColor"><path d="M2 4.6 10.2 3.5V11H2zm9.4-1.3L22 1.8V11H11.4zM2 12.2h8.2v7.6L2 18.6zm9.4 0H22v9.3L11.4 20z"/></svg>下载 Windows 版</a>
+          <span>Windows 10 / 11 · x64</span>
+        </div>
+      </div>
+      <button class="copy mobile" data-copy><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-link-horizontal lucide-link-2" aria-hidden="true"><path d="M9 17H7A5 5 0 0 1 7 7h2"></path><path d="M15 7h2a5 5 0 1 1 0 10h-2"></path><line x1="8" x2="16" y1="12" y2="12"></line></svg>复制链接，到电脑上下载</button>
+    </section>
+    <section id="features" class="tour" aria-label="功能预览">
+      <div class="screen">
+        <button class="preview" aria-label="放大查看笔记库截图" aria-haspopup="dialog">
+          <img id="shot" src="images/app.webp" alt="屿记笔记库中打开的京都漫游计划，展示笔记置顶、星标和即时排版" width="2680" height="1594" fetchpriority="high">
+          <span class="lights" aria-hidden="true"></span><span class="zoom"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-maximize-2" aria-hidden="true"><path d="M15 3h6v6"></path><path d="m21 3-7 7"></path><path d="m3 21 7-7"></path><path d="M9 21H3v-6"></path></svg></span>
+        </button>
+        <button type="button" aria-label="上一个功能" class="prev"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-left" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button>
+        <button type="button" aria-label="下一个功能" class="next"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+      </div>
+      <div class="chapters" role="group" aria-label="选择预览功能">
+        <button aria-pressed="true" data-img="app.webp" data-text="把文件夹变成笔记库。按标签筛选，用星标收藏，把常用的几篇钉在最上面。"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-notebook-text" aria-hidden="true"><path d="M2 6h4"></path><path d="M2 10h4"></path><path d="M2 14h4"></path><path d="M2 18h4"></path><rect width="16" height="20" x="4" y="2" rx="2"></rect><path d="M9.5 8h5"></path><path d="M9.5 12H16"></path><path d="M9.5 16H14"></path></svg>笔记管理</button>
+        <button aria-pressed="false" data-img="commands.webp" data-text="在行首输入 /，用中文或拼音筛选命令。试试 /db 添加待办，/glk 插入高亮块。"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-slash lucide-slash-square" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><line x1="9" x2="15" y1="15" y2="9"></line></svg>快捷排版</button>
+        <button aria-pressed="false" data-img="map.webp" data-text="选中多级列表生成思维导图。拖动分支调整层级和顺序，切换向右展开或同级并排。"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-network" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"></rect><rect x="2" y="16" width="6" height="6" rx="1"></rect><rect x="9" y="2" width="6" height="6" rx="1"></rect><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path><path d="M12 12V8"></path></svg>思维导图</button>
+        <button aria-pressed="false" data-img="grid.webp" data-text="从电子表格粘贴多行数据，调整列对齐方式。保存后仍是 Markdown 表格。"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-table-2" aria-hidden="true"><path d="M3 9h18"></path><path d="M9 3v18"></path><rect x="3" y="3" width="18" height="18" rx="2"></rect></svg>表格编辑</button>
+        <button aria-pressed="false" data-img="document.png" data-text="库外的 .md 和 .markdown 文件在独立窗口中打开。只在你点「加入笔记库」时复制一份。"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-files" aria-hidden="true"><path d="M15 2h-4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8"></path><path d="M16.706 2.706A2.4 2.4 0 0 0 15 2v5a1 1 0 0 0 1 1h5a2.4 2.4 0 0 0-.706-1.706z"></path><path d="M5 7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 1.732-1"></path></svg>独立文稿</button>
+      </div>
+      <p id="caption" aria-live="polite">把文件夹变成笔记库。按标签筛选，用星标收藏，把常用的几篇钉在最上面。</p>
+    </section>
+
+    <section id="guide" class="guide">
+      <div class="wrap">
+        <div class="guide-top"><div><p class="eyebrow">快速上手</p><h2>从第一篇笔记开始</h2></div>
+          <div class="switch" role="group" aria-label="选择入门指南的平台">
+            <button data-guide="mac" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24" class="os-icon" fill="currentColor"><path d="M17.05 12.54c.03 3.32 2.91 4.43 2.94 4.45-.03.08-.46 1.58-1.52 3.13-.92 1.34-1.88 2.67-3.38 2.7-1.47.03-1.96-.87-3.65-.87-1.68 0-2.22.84-3.62.9-1.45.05-2.55-1.45-3.48-2.79-1.9-2.74-3.35-7.75-1.4-11.13.97-1.68 2.7-2.74 4.58-2.77 1.42-.03 2.77.96 3.64.96.87 0 2.5-1.19 4.22-1.01.72.03 2.74.29 4.03 2.18-.1.07-2.4 1.41-2.36 4.25zm-2.78-8.17C15.04 3.44 15.57 2.14 15.42.86c-1.11.04-2.45.74-3.25 1.67-.71.82-1.34 2.14-1.17 3.39 1.24.1 2.52-.63 3.27-1.55z"/></svg>macOS</button>
+            <button data-guide="win" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" class="os-icon" fill="currentColor"><path d="M2 4.6 10.2 3.5V11H2zm9.4-1.3L22 1.8V11H11.4zM2 12.2h8.2v7.6L2 18.6zm9.4 0H22v9.3L11.4 20z"/></svg>Windows</button>
+          </div>
+        </div>
+        <div class="steps">
+          <article><span>01</span><h3>打开屿记</h3>
+            <p data-for="mac">将压缩包解压，把「屿记.app」拖入应用程序。首次启动可以先浏览「文稿」目录中屿记创建的示例笔记。</p>
+            <p data-for="win" hidden>右键点击压缩包，选择「全部提取」。打开 Yuji 文件夹，双击 Yuji.exe，保留同目录的资源和 DLL。</p>
+          </article>
+          <article><span>02</span><h3>写下想法</h3><p>按 <kbd data-key="N">⌘ N</kbd> 新建笔记。输入标题，按回车进入正文。输入 <kbd>/</kbd> 选一个标题、待办或表格，马上开始写。</p></article>
+          <article><span>03</span><h3>找回你的笔记</h3><p>屿记会自动保存。按 <kbd data-key="K">⌘ K</kbd> 搜索笔记库，按 <kbd data-key="F">⌘ F</kbd> 在文内查找。已有 Markdown 文件夹？在主窗口按 <kbd data-key="O">⌘ O</kbd> 打开。</p></article>
+        </div>
+        <div class="links"><a href="https://github.com/haoxiaomei0920/yuji-notes/blob/main/docs/guide.zh-CN.md">阅读完整指南<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a><a href="https://github.com/haoxiaomei0920/yuji-notes/releases/tag/v0.8.0-beta">安装与校验说明<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></div>
+      </div>
+    </section>
+
+    <section class="wrap faq" id="faq">
+      <div><p class="eyebrow">常见问题</p><h2>使用前，<br>你可能想了解</h2><a class="feedback" href="https://github.com/haoxiaomei0920/yuji-notes/issues/new">反馈问题或建议<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></div>
+      <div class="questions">
+        <details><summary>我的电脑能运行屿记吗？</summary><p>当前提供 macOS 13 及以上的 Apple 芯片版，以及 Windows 10 / 11 的 x64 版。暂不提供 Intel Mac、Linux 或手机应用。Mac 版未经 Apple 公证，Windows 版尚未签名，也未在 Windows 实机完成验证。请从本项目下载，先用示例笔记体验。</p></details>
+        <details><summary>屿记免费吗？需要注册吗？</summary><p>免费，无需账号，也无需联网即可写作。屿记的项目代码采用 <a href="https://github.com/haoxiaomei0920/yuji-notes/blob/main/LICENSE">MIT 许可</a>，可在 GitHub 查看源码、提交建议和参与开发。</p></details>
+        <details><summary>笔记存在哪里，怎么备份？</summary><p>默认在电脑的「文稿」或「文档」目录下的「屿记」文件夹。关闭应用后，复制整个笔记库，包括 assets 图片目录和隐藏的 .yuji 文件夹，即可备份。应用没有内置加密或自动跨设备同步，置顶状态只保存在本机。</p></details>
+        <details><summary>能直接编辑已有的 Markdown 文件吗？</summary><p>可以。在主窗口按 <kbd data-key="Shift+O">⌘ ⇧ O</kbd> 打开 UTF-8 的 .md 或 .markdown 文件。修改会自动保存到原位置。想保留原件，请先另存为一份副本。另存为和加入笔记库只复制文稿文本，请检查相对链接和图片。</p></details>
+        <details><summary>用其他软件打开，排版会保留吗？</summary><p>标题、列表和表格等内容以 Markdown 保存。字体颜色和重点标记使用内嵌 HTML，思维导图保存在 yuji-mindmap 代码块中。其他编辑器可能直接显示这些标记或数据。</p></details>
+        <details><summary>下载慢，或者想验证安装包怎么办？</summary><p>可从 <a href="https://github.com/haoxiaomei0920/yuji-notes/releases/tag/v0.8.0-beta">GitHub Releases</a> 重新下载对应平台的 ZIP 文件。参照发布页的校验命令，将输出与 <a href="https://github.com/haoxiaomei0920/yuji-notes/releases/download/v0.8.0-beta/SHA256SUMS.txt">SHA256SUMS.txt</a> 核对。遇到问题请说明系统、版本和复现步骤，避免公开私人笔记。</p></details>
+      </div>
+    </section>
+    <section class="end">
+      <h2>下一篇，写在屿记。</h2>
+      <div><a class="button solid" href="#download" data-open><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg>免费下载</a><button class="copy" data-copy><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-link-horizontal lucide-link-2" aria-hidden="true"><path d="M9 17H7A5 5 0 0 1 7 7h2"></path><path d="M15 7h2a5 5 0 1 1 0 10h-2"></path><line x1="8" x2="16" y1="12" y2="12"></line></svg>分享屿记</button></div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#top"><img src="images/icon.png" alt="" width="44" height="44"><b>屿记</b><span>Yuji Notes</span></a><div><a href="https://github.com/haoxiaomei0920/yuji-notes">GitHub</a><a href="https://github.com/haoxiaomei0920/yuji-notes/releases">更新日志</a><a href="https://github.com/haoxiaomei0920/yuji-notes/issues">问题反馈</a><a href="https://github.com/haoxiaomei0920/yuji-notes/blob/main/docs/credits.md">素材与许可</a></div></footer>
+  <dialog id="lightbox" aria-label="功能截图"><form method="dialog"><button aria-label="关闭截图"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></form><div><img alt=""></div></dialog>
+  <dialog id="installer" aria-labelledby="dialog-title">
+    <form method="dialog"><button aria-label="关闭下载窗口"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></form>
+    <p class="eyebrow">屿记 · v0.8.0 Beta</p><h2 id="dialog-title">选择适合你的版本</h2>
+    <div class="chooser">
+      <a href="https://github.com/haoxiaomei0920/yuji-notes/releases/download/v0.8.0-beta/Yuji-0.8.0-macOS-arm64.zip" data-get="mac"><svg aria-hidden="true" viewBox="0 0 24 24" class="os-icon" fill="currentColor"><path d="M17.05 12.54c.03 3.32 2.91 4.43 2.94 4.45-.03.08-.46 1.58-1.52 3.13-.92 1.34-1.88 2.67-3.38 2.7-1.47.03-1.96-.87-3.65-.87-1.68 0-2.22.84-3.62.9-1.45.05-2.55-1.45-3.48-2.79-1.9-2.74-3.35-7.75-1.4-11.13.97-1.68 2.7-2.74 4.58-2.77 1.42-.03 2.77.96 3.64.96.87 0 2.5-1.19 4.22-1.01.72.03 2.74.29 4.03 2.18-.1.07-2.4 1.41-2.36 4.25zm-2.78-8.17C15.04 3.44 15.57 2.14 15.42.86c-1.11.04-2.45.74-3.25 1.67-.71.82-1.34 2.14-1.17 3.39 1.24.1 2.52-.63 3.27-1.55z"/></svg><span>下载 macOS 版<small>Apple 芯片 · macOS 13+ · 1.1 MB</small></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg></a>
+      <a href="https://github.com/haoxiaomei0920/yuji-notes/releases/download/v0.8.0-beta/Yuji-0.8.0-Windows-x64.zip" data-get="win"><svg aria-hidden="true" viewBox="0 0 24 24" class="os-icon" fill="currentColor"><path d="M2 4.6 10.2 3.5V11H2zm9.4-1.3L22 1.8V11H11.4zM2 12.2h8.2v7.6L2 18.6zm9.4 0H22v9.3L11.4 20z"/></svg><span>下载 Windows 版<small>Windows 10 / 11 · x64 · 155 MB</small></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg></a>
+    </div>
+    <p class="notice">Mac 版未经 Apple 公证，Windows 版尚未签名，待 Windows 实机验证。首次使用请先备份重要文件。</p>
+    <div class="links"><a href="https://github.com/haoxiaomei0920/yuji-notes/releases/tag/v0.8.0-beta">完整发布说明<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a><a href="https://github.com/haoxiaomei0920/yuji-notes/releases/download/v0.8.0-beta/SHA256SUMS.txt">校验文件<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg></a></div>
+  </dialog>
+  <div class="toast" role="status"></div>
+</body>
+</html>

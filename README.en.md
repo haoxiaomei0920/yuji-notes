@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/icon.png" width="92" alt="Yuji Notes icon"></p>
 <h1 align="center">Yuji Notes · 屿记</h1>
 <p align="center">Keep a folder of notes or open a single Markdown file.</p>
-<p align="center"><a href="README.md">简体中文</a> · <b>English</b> · <a href="https://github.com/haoxiaomei0920/yuji-notes/releases/tag/v0.8.0-beta">Download</a> · <a href="docs/releases/v0.8.0-beta.md">v0.8.0 Beta</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
+<p align="center"><a href="https://haoxiaomei0920.github.io/yuji-notes/">Website</a> · <a href="README.md">简体中文</a> · <b>English</b> · <a href="https://github.com/haoxiaomei0920/yuji-notes/releases/tag/v0.8.0-beta">Download</a> · <a href="docs/releases/v0.8.0-beta.md">v0.8.0 Beta</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
 
 ![A sample Kyoto travel note in the library](docs/images/library.png)
 

@@ -19,3 +19,9 @@ The [MIT License](../LICENSE) covers the Yuji Notes project code. Third-party co
 ## 示例照片 · Sample photograph
 
 [Traditional street with pagoda at sunset](https://unsplash.com/photos/traditional-street-with-pagoda-at-sunset-ErFt-wgrOFg) by [PJH](https://unsplash.com/@dokae) appears in [京都漫游计划](../samples/旅行/京都漫游计划.md) and the library and search screenshots. The photo is distributed under the [Unsplash License](https://unsplash.com/license).
+
+## 官网素材 · Website artwork
+
+官网使用屿记的示例笔记截图。山水背景由 OpenAI 图像生成工具创作。
+
+The website features screenshots of the sample notes. The lake landscape was generated with OpenAI’s image generation tool.
