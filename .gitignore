@@ -1,0 +1,16 @@
+node_modules/
+build/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.p12
+*.key
+*.pfx
+*.mobileprovision
+*.sqlite*
+*.draft
+.yuji/
+Thumbs.db

@@ -1,0 +1,99 @@
+.mind-screen{
+  position:fixed;inset:0;z-index:25;background:var(--paper);
+  display:flex;flex-direction:column;--mesh:color-mix(in srgb,var(--muted) 23%,transparent);
+}
+.mind-screen header{display:flex;align-items:center;gap:13px;border-bottom:1px solid var(--line);padding:0 22px 0 86px;min-height:64px}
+.mind-screen header b{font-size:16px;white-space:nowrap}
+.mind-origin{color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:45%}
+.mind-badge{background:var(--chosen);color:var(--strong);border-radius:9px;width:32px;height:32px;display:grid;place-items:center}
+.mind-badge svg{width:19px;height:19px}
+.mind-screen header small{margin-left:auto;font-size:12px;white-space:nowrap;color:var(--muted)}
+.mind-screen header button{font-size:14px;height:34px;padding:0 14px}
+.mind-screen header .mind-done{background:var(--accent);color:#fff;gap:6px}
+.mind-done:hover{filter:brightness(.94)}
+.mind-stage{flex:1;position:relative;isolation:isolate;min-height:0}
+.mind-stage,.map-thumb,.map-thumb:hover{
+  background-color:var(--panel);
+  background-image:radial-gradient(circle at 1px 1px,var(--mesh) .95px,transparent 1px);
+  background-size:20px 20px
+}
+.mind-board{position:absolute!important;inset:0;z-index:0;overflow:hidden}
+.mind-board .map-container{line-height:1.5}
+.mind-board .map-container .me-root .me-tpc{font-weight:600;font-size:21px;box-shadow:0 4px 12px var(--shadow)}
+.mind-board .map-container .me-main>.me-wrapper>.me-parent>.me-tpc{font-weight:550;font-size:16px;box-shadow:0 3px 8px var(--shadow)}
+.mind-board .map-container .me-tpc{cursor:pointer;overflow-wrap:anywhere;font-size:15px}
+.mind-board .map-container #input-box{background:var(--paper);z-index:150;overflow-wrap:anywhere}
+.mind-tools,.mind-zoom{
+  display:flex;gap:4px;align-items:center;background:var(--paper);border:1px solid var(--line);
+  box-shadow:0 3px 14px var(--shadow);padding:5px 7px;border-radius:13px;position:absolute;z-index:2;
+  color:var(--body);font-size:13px
+}
+.mind-tools{top:20px;left:50%;transform:translateX(-50%)}
+.mind-tools button,.mind-zoom button{height:32px;min-width:32px;gap:6px;padding:0 8px}
+.mind-tools button:hover,.mind-zoom button:hover{color:var(--strong);background:var(--active)}
+.mind-tools button:disabled{opacity:.32}
+.mind-tools button[aria-label="删除节点"]:enabled:hover{background:#d5766517;color:#d35b49}
+.mind-zoom{bottom:22px;right:24px}
+.mind-zoom button:nth-child(2){min-width:52px;font-variant-numeric:tabular-nums}
+.map-help{pointer-events:none;position:absolute;bottom:31px;left:24px;color:var(--muted);font-size:12px;display:flex;align-items:center;gap:9px;background:var(--panel);padding:4px}
+.map-message{position:absolute;top:80px;left:50%;transform:translateX(-50%);z-index:3;border-radius:9px;background:var(--ink);color:var(--paper);padding:9px 15px;font-size:13px}
+.map-confirm .cancel{background:transparent;color:#cc6657}
+.map-preview{
+  --mesh:color-mix(in srgb,var(--muted) 16%,transparent);
+  border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  background:var(--paper);-webkit-user-select:none;user-select:none;
+}
+.map-caption{display:flex;align-items:center;gap:8px;padding:8px 13px;font-size:13px;font-weight:550;border-bottom:1px solid var(--line);line-height:1.5;min-height:42px}
+.map-caption>svg{color:var(--strong)}
+.map-caption span{margin-right:auto;font-size:12px;color:var(--muted);font-weight:400}
+.map-caption button{height:26px;padding:0 6px;gap:5px;font-size:12px;font-weight:400;color:var(--strong)}
+.map-caption button:last-child{color:var(--muted)}
+.map-caption button svg{width:14px;height:14px}
+.map-thumb{width:100%;padding:12px 8px;border-radius:0}
+.map-thumb:disabled{opacity:1}
+.map-thumb:enabled:hover{background-color:var(--sidebar)}
+.map-svg{display:block;width:100%;height:auto;stroke-width:1;overflow:visible}
+.map-svg text{pointer-events:none}
+@container(max-width:775px){
+ .format-bar{gap:2px;padding-inline:12px}
+ .format-bar i{margin:0 3px}
+ .fmt{width:28px}
+}
+@container(max-width:650px){
+ .format-bar{gap:1px;padding-inline:8px}
+ .format-bar i{margin:0 2px}
+ .fmt{width:27px}
+}
+@container(max-width:560px){
+ .fmt-quote,.fmt-strike{display:none}
+ .insert .action:is(.option-strike,.option-quote){display:flex}
+}
+@container(max-width:500px){
+ .fmt-link,.fmt-image{display:none}
+ .insert .action:is(.option-link,.option-image){display:flex}
+}
+.mind-layout{margin-left:auto;display:flex;gap:3px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:3px}
+.mind-screen .mind-layout button{padding:0 11px;gap:6px;height:29px;font-size:13px;color:var(--muted)}
+.mind-screen .mind-layout button[aria-pressed=true]{background:var(--chosen);color:var(--strong);font-weight:550}
+.mind-layout svg{width:16px;height:16px}
+.mind-board .map-container,.mind-board .me-parent .me-tpc{cursor:grab}
+.mind-board .map-container:active,.mind-board .me-parent .me-tpc:active{cursor:grabbing}
+.mind-board .me-nodes.down{--main-gap-y:14px;--node-gap-x:40px;--node-gap-y:8px}
+.mind-board .me-nodes.down .me-children .me-parent>.me-tpc{border-color:var(--line);border-radius:8px}
+.mind-board .map-container .me-parent .me-tpc .insert-preview.show{background:var(--accent);opacity:.8}
+.mind-board .map-container .me-parent .me-tpc .insert-preview.in{background:var(--chosen);outline:2px solid var(--accent);opacity:.55;border-radius:inherit}
+@media(max-width:940px){
+  .mind-screen header{gap:9px;padding-right:14px}
+  .mind-screen .mind-layout button{padding:0 8px}
+  .mind-origin{max-width:14vw}
+}
+.mind-board .me-tpc[data-drop="in"]{outline:3px solid var(--selected);outline-offset:4px}
+.mind-board .me-parent .me-tpc[data-drop]::after{
+  content:"";pointer-events:none;position:absolute;left:0;right:0;height:4px;border-radius:4px;
+  background:var(--accent);box-shadow:0 0 0 3px var(--chosen)
+}
+.mind-board .me-parent [data-drop="before"]::after{top:-10px}
+.mind-board .me-parent [data-drop="after"]::after{bottom:-10px}
+.mind-board .down .me-parent .me-tpc[data-drop]::after{height:100%;width:4px;top:0;bottom:auto}
+.mind-board .down .me-parent [data-drop="before"]::after{left:-10px;right:auto}
+.mind-board .down .me-parent [data-drop="after"]::after{left:auto;right:-10px}

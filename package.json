@@ -1,0 +1,33 @@
+{
+  "name": "yuji-notes",
+  "version": "0.8.0",
+  "description": "屿记 · 本地 Markdown 笔记",
+  "scripts": {
+    "test": "node --test tests/*.test.js && npm run build && node tests/run.cjs && sleep 1 && YUJI_TEST_MAPS=1 node tests/run.cjs && sleep 1 && YUJI_TEST_RICH=1 node tests/run.cjs && sleep 1 && YUJI_TEST_CURSOR=1 node tests/run.cjs && sleep 1 && YUJI_TEST_FILES=1 node tests/run.cjs && sleep 1 && YUJI_TEST_PINS=1 node tests/run.cjs",
+    "build": "bash scripts/build.sh",
+    "start": "open build/屿记.app",
+    "build:win": "node scripts/windows.mjs",
+    "build:win-ui": "node scripts/windows.mjs --ui"
+  },
+  "dependencies": {
+    "@codemirror/commands": "^6.11.2",
+    "@codemirror/lang-markdown": "^6.5.3",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.3",
+    "lucide-react": "^1.93.0",
+    "mind-elixir": "6.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "extract-zip": "^2.0.1",
+    "pe-library": "^2.0.3",
+    "resedit": "^3.1.1",
+    "yazl": "^3.3.1"
+  },
+  "private": true,
+  "license": "MIT"
+}
